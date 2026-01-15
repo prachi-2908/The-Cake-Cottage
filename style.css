@@ -1,0 +1,77 @@
+:root {
+    --black-c : #000000;
+    --dark-pink : #CF0F47;
+    --med-pink : #FF0B55;
+    --light-pink : #FFDEDE;
+}
+
+* {
+    margin : 0px;
+    padding : 0px;
+}
+
+body {
+    background-color: var(--dark-pink);
+    text-align : center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container {
+    height : 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height : 60vmin;
+    width : 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap : 1.5vmin;
+}
+
+.box {
+    height : 18vmin;
+    width : 18vmin;
+    background-color: var(--light-pink);
+    border-radius: 0.5rem;
+    border : none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.1);
+    font-size: 8vmin;
+    color: #FF0B55;
+}
+
+#rstbtn {
+    background-color: var(--black-c);
+    color : var(--light-pink);
+    border-radius: 0.5rem;
+    padding : 0.5rem;
+    font-size: 1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#newbtn {
+    background-color: var(--black-c);
+    color : var(--light-pink);
+    border-radius: 0.5rem;
+    padding : 0.5rem;
+    font-size: 1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 20px;
+}
+
+#msg {
+    color :#FFDEDE;
+    font-size: 6vmin;
+}
+
+.msgcon {
+    height : 10vmin;
+}
+
+.hide {
+    display : none;
+}
